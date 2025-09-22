@@ -1,0 +1,40 @@
+{
+  "expo": {
+    "name": "oceanHazard",
+    "slug": "ocean-hazard",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow access to photos to submit hazard evidence."
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationPermission": "Allow access to location for geotagging hazard reports."
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "e0c59ecd-0897-45e3-8874-3894474edfa3"
+      }
+    },
+    "android": {
+      "package": "com.jayesh22.oceanhazard"
+    }
+  }
+}

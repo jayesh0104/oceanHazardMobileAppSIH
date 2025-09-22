@@ -1,0 +1,49 @@
+# Node modules (already handled by EAS)
+node_modules/
+
+# Build outputs
+android/app/build/
+ios/build/
+web-build/
+dist/
+build/
+
+# OS/IDE files
+.DS_Store
+*.iml
+.idea/
+.vscode/
+
+# Test files and coverage
+__tests__/
+coverage/
+*.spec.js
+*.test.js
+
+# Environment files (if you don't want to upload secrets!)
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+
+# Expo/React Native cache
+.expo/
+.expo-shared/
+npm-debug.log*
+yarn-error.log
+package-lock.json
+
+# Firebase/Google/Apple config files (if you use env vars for secrets)
+google-services.json
+GoogleService-Info.plist
+
+# Miscellaneous
+*.bak
+*.swp
+*.tmp
+
+# Media or assets not used in app (for example, design files)
+design/
+mockups/
+assets/raw/
